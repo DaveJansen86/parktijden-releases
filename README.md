@@ -18,7 +18,7 @@ Parktijden is een Android-app waarmee je in één oogopslag ziet hoe lang je moe
 
 De app werkt voor **Efteling, Disneyland Park, Disney Adventure World, Walibi Holland, Toverland, Europa-Park, Rulantica en Movie Park**.
 
-Alle gegevens komen rechtstreeks van de parken zelf. Parktijden is geen officiële app van de parken.
+Parktijden toont actuele wachttijden, shows en openingstijden. Parktijden is geen officiële app van de parken en is niet verbonden aan de parken.
 
 ---
 
